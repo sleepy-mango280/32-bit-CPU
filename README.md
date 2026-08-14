@@ -1,0 +1,1 @@
+A 32-Bit single-cycle processor datapath designed and simulated in Logisim-Evolution. This project implements core MIPS-style architectural components, including instruction decoding, a multi-register file, an ALU with control multiplexing, sign extension, and memory write-back stages.
